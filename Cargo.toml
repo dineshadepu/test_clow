@@ -1,0 +1,8 @@
+[package]
+name = "test_clow"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cudarc = {version = "0.19.0",  features=["cuda-13010"]}
+clow = {version = "0.1"}
